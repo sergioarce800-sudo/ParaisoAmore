@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amada esposa ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M83.4,17.4c-8.6-8.6-22.6-8.6-31.2,0L50,20.6l-2.2-2.2c-8.6-8.6-22.6-8.6-31.2,0c-8.6,8.6-8.6,22.6,0,31.2l33.4,33.4c0.6,0.6,1.4,0.9,2.2,0.9s1.6-0.3,2.2-0.9l33.4-33.4C92,40,92,26,83.4,17.4z' fill='%23FF5C5C'/%3E%3Cpath d='M83.4,17.4c-8.6-8.6-22.6-8.6-31.2,0L50,20.6l-2.2-2.2c-8.6-8.6-22.6-8.6-31.2,0c-8.6,8.6-8.6,22.6,0,31.2l33.4,33.4c0.6,0.6,1.4,0.9,2.2,0.9s1.6-0.3,2.2-0.9l33.4-33.4C92,40,92,26,83.4,17.4z' fill='%23E72382'/%3E%3C/svg%3E">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #0a0a0a;
+            --color-card-bg: #1a1a1a;
+            --color-text-light: #fafafa;
+            --color-text-dim: #9ca3af; /* Gray-400 */
+            --color-accent-gold: #e8c47e;
+            --color-accent-red: #dc2626;
+            --color-button: #dc2626;
+        }
+        
+        .header-bg {
+            background: linear-gradient(135deg, #a723e7 0%, #ff6b6b 100%);
+        }
+        .text-shadow-custom {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        @keyframes pulse-grow {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        .animate-pulse-grow {
+            animation: pulse-grow 2s ease-in-out infinite;
+        }
+        .message-box {
+            min-height: 100px;
+        }
+        .no-spin::-webkit-inner-spin-button,
+        .no-spin::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        .no-spin {
+            -moz-appearance: textfield;
+        }
+        
+        /* Estilos específicos para la sección de deudas (lujoso) */
+        .debt-section-bg {
+            background-color: var(--color-bg);
+            color: var(--color-text-light);
+        }
+        .debt-section-card {
+            background-color: var(--color-card-bg);
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+        .debt-section-h2, .debt-section-h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--color-accent-gold);
+        }
+        .debt-section-p {
+            color: var(--color-text-dim);
+        }
+        .debt-section-input {
+            background-color: #2a2a2a;
+            border: 1px solid #4a4a4a;
+            color: var(--color-text-light);
+            transition: all 0.2s ease-in-out;
+        }
+        .debt-section-input:focus {
+            border-color: var(--color-accent-gold);
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(232, 196, 126, 0.5);
+        }
+        .debt-section-button {
+            background-color: var(--color-button);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .debt-section-button:hover {
+            background-color: #ef4444; /* Rojo más brillante */
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="header-bg text-white py-16 px-4 sm:px-6 lg:px-8 text-center rounded-b-3xl shadow-xl">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl sm:text-5xl font-bold mb-4 text-shadow-custom animate-pulse-grow">Para la mujer más increíble del mundo</h1>
+            <p class="text-lg sm:text-xl font-light mb-8">Mi vida, mi amor, mi todo. Con esta página, quiero mostrarte lo especial que eres para mí.</p>
+            <div class="flex justify-center items-center space-x-4">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M83.4,17.4c-8.6-8.6-22.6-8.6-31.2,0L50,20.6l-2.2-2.2c-8.6-8.6-22.6-8.6-31.2,0c-8.6,8.6-8.6,22.6,0,31.2l33.4,33.4c0.6,0.6,1.4,0.9,2.2,0.9s1.6-0.3,2.2-0.9l33.4-33.4C92,40,92,26,83.4,17.4z' fill='%23FF5C5C'/%3E%3Cpath d='M83.4,17.4c-8.6-8.6-22.6-8.6-31.2,0L50,20.6l-2.2-2.2c-8.6-8.6-22.6-8.6-31.2,0c-8.6,8.6-8.6,22.6,0,31.2l33.4,33.4c0.6,0.6,1.4,0.9,2.2,0.9s1.6-0.3,2.2-0.9l33.4-33.4C92,40,92,26,83.4,17.4z' fill='%23E72382'/%3E%3C/svg%3E" alt="Corazón de iPhone" class="h-10 w-10">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50,7.6L61.8,37.3l31.2,4.5l-22.6,22.1l5.3,31.1L50,73.4l-27.7,14.6l5.3-31.1L7,41.8l31.2-4.5L50,7.6z' fill='%23FFC107'/%3E%3Cpath d='M50,7.6L61.8,37.3l31.2,4.5l-22.6,22.1l5.3,31.1L50,73.4l-27.7,14.6l5.3-31.1L7,41.8l31.2-4.5L50,7.6z' fill='%23FF9800'/%3E%3C/svg%3E" alt="Estrella de iPhone" class="h-10 w-10">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50,10c-11.2,0-20.3,9.1-20.3,20.3c0,11.2,9.1,20.3,20.3,20.3s20.3-9.1,20.3-20.3C70.3,19.1,61.2,10,50,10z' fill='%23E91E63'/%3E%3Cpath d='M50,20.3c-5.7,0-10.3,4.6-10.3,10.3c0,5.7,4.6,10.3,10.3,10.3s10.3-4.6,10.3-10.3C60.3,24.9,55.7,20.3,50,20.3z' fill='%23F06292'/%3E%3Cpath d='M38.8,30.3c-2.7-2.7-7.2-2.7-9.9,0c-2.7,2.7-2.7,7.2,0,9.9l12.4,12.4c-3.1,3.1-4.9,7.4-4.9,11.8c0,10.3,8.4,18.7,18.7,18.7c10.3,0,18.7-8.4,18.7-18.7c0-4.4-1.8-8.7-4.9-11.8l12.4-12.4c2.7-2.7,2.7-7.2,0-9.9c-2.7-2.7-7.2-2.7-9.9,0l-12.4,12.4c-3.1-3.1-7.4-4.9-11.8-4.9c-4.4,0-8.7,1.8-11.8,4.9L38.8,30.3z' fill='%23E91E63'/%3E%3Cpath d='M50,70c-2.8,0-5.1-2.3-5.1-5.1c0-2.8,2.3-5.1,5.1-5.1s5.1,2.3,5.1,5.1C55.1,67.7,52.8,70,50,70z' fill='%23F06292'/%3E%3C/svg%3E" alt="Rosa de iPhone" class="h-10 w-10">
+            </div>
+        </div>
+    </header>
+
+    <main class="py-12 px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-6xl mx-auto mt-12 debt-section-bg p-8 sm:p-12 rounded-2xl">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-2 debt-section-h2">Organización de Deudas del Mes</h2>
+                <p class="text-lg mb-8 debt-section-p">Juntos podemos organizar nuestras finanzas de la mejor manera.</p>
+            </div>
+            
+            <div class="debt-section-card p-6 sm:p-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-10">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-6 debt-section-h4">Agregar Nuevo Gasto</h4>
+                        <div class="space-y-6">
+                            <div>
+                                <label for="expenseConcept" class="block text-sm font-medium debt-section-p">Concepto</label>
+                                <input type="text" id="expenseConcept" class="mt-2 block w-full rounded-md border-0 shadow-sm px-4 py-2 debt-section-input" placeholder="Ej. Luz">
+                            </div>
+                            <div>
+                                <label for="expenseTotal" class="block text-sm font-medium debt-section-p">Total (Soles)</label>
+                                <input type="number" id="expenseTotal" class="mt-2 block w-full rounded-md border-0 shadow-sm px-4 py-2 debt-section-input">
+                            </div>
+                            <div>
+                                <label for="expenseHer" class="block text-sm font-medium debt-section-p">Aporta Ella</label>
+                                <input type="number" id="expenseHer" class="mt-2 block w-full rounded-md border-0 shadow-sm px-4 py-2 debt-section-input">
+                            </div>
+                            <div>
+                                <label for="expenseMe" class="block text-sm font-medium debt-section-p">Aporto Yo</label>
+                                <input type="number" id="expenseMe" class="mt-2 block w-full rounded-md border-0 shadow-sm px-4 py-2 debt-section-input">
+                            </div>
+                            <div class="flex justify-end pt-4">
+                                <button id="addExpenseBtn" class="debt-section-button text-white font-bold py-3 px-6 rounded-full shadow-md">
+                                    Agregar Gasto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-6 debt-section-h4">Agregar Nuevo Ingreso</h4>
+                        <div class="space-y-6">
+                            <div>
+                                <label for="incomeConcept" class="block text-sm font-medium debt-section-p">Concepto</label>
+                                <input type="text" id="incomeConcept" class="mt-2 block w-full rounded-md border-0 shadow-sm px-4 py-2 debt-section-input" placeholder="Ej. Salario">
+                            </div>
+                            <div>
+                                <label for="incomeTotal" class="block text-sm font-medium debt-section-p">Total (Soles)</label>
+                                <input type="number" id="incomeTotal" class="mt-2 block w-full rounded-md border-0 shadow-sm px-4 py-2 bg-gray-600 cursor-not-allowed text-gray-300" readonly>
+                            </div>
+                            <div>
+                                <label for="incomeHer" class="block text-sm font-medium debt-section-p">Aporta Ella</label>
+                                <input type="number" id="incomeHer" class="mt-2 block w-full rounded-md border-0 shadow-sm px-4 py-2 debt-section-input" oninput="updateIncomeTotal()">
+                            </div>
+                            <div>
+                                <label for="incomeMe" class="block text-sm font-medium debt-section-p">Aporto Yo</label>
+                                <input type="number" id="incomeMe" class="mt-2 block w-full rounded-md border-0 shadow-sm px-4 py-2 debt-section-input" oninput="updateIncomeTotal()">
+                            </div>
+                            <div class="flex justify-end pt-4">
+                                <button id="addIncomeBtn" class="debt-section-button text-white font-bold py-3 px-6 rounded-full shadow-md">
+                                    Agregar Ingreso
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-700">
+                        <thead class="bg-gray-800">
+                            <tr>
+                                <th scope="col" class="px-6 py-4 text-left text-xs font-medium text-gray-400 uppercase tracking-wider">
+                                    Concepto
+                                </th>
+                                <th scope="col" class="px-6 py-4 text-right text-xs font-medium text-gray-400 uppercase tracking-wider">
+                                    Total (Soles)
+                                </th>
+                                <th scope="col" class="px-6 py-4 text-right text-xs font-medium text-gray-400 uppercase tracking-wider">
+                                    Aporta Ella
+                                </th>
+                                <th scope="col" class="px-6 py-4 text-right text-xs font-medium text-gray-400 uppercase tracking-wider">
+                                    Aporto Yo
+                                </th>
+                                <th scope="col" class="px-6 py-4 text-right text-xs font-medium text-gray-400 uppercase tracking-wider">
+                                    Acción
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-700" id="expenseTableBody">
+                            </tbody>
+                        <tfoot class="bg-gray-800">
+                            <tr class="bg-gray-800">
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-bold" style="color:#22c55e;">INGRESOS TOTALES</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-bold" style="color:#22c55e;" id="totalIncome"></td>
+                                <td id="totalIncomeHer" class="px-6 py-4 whitespace-nowrap text-right text-sm font-bold" style="color:#22c55e;"></td>
+                                <td id="totalIncomeMe" class="px-6 py-4 whitespace-nowrap text-right text-sm font-bold" style="color:#22c55e;"></td>
+                                <td></td>
+                            </tr>
+                            <tr class="bg-gray-800">
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-semibold" style="color:#ef4444;">GASTOS TOTALES</td>
+                                <td id="totalExpenses" class="px-6 py-4 whitespace-nowrap text-right text-sm font-semibold" style="color:#ef4444;"></td>
+                                <td id="totalContributionHer" class="px-6 py-4 whitespace-nowrap text-right text-sm font-semibold" style="color:#ef4444;"></td>
+                                <td id="totalContributionMe" class="px-6 py-4 whitespace-nowrap text-right text-sm font-semibold" style="color:#ef4444;"></td>
+                                <td></td>
+                            </tr>
+                            <tr class="bg-gray-800">
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-bold" style="color:var(--color-accent-gold);">SALDO DISPONIBLE</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-bold" style="color:var(--color-accent-gold);" id="totalBalance"></td>
+                                <td id="balanceHer" class="px-6 py-4 whitespace-nowrap text-right text-sm font-bold" style="color:var(--color-accent-gold);"></td>
+                                <td id="balanceMe" class="px-6 py-4 whitespace-nowrap text-right text-sm font-bold" style="color:var(--color-accent-gold);"></td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center mt-12">
+                <div class="bg-white rounded-2xl shadow-lg p-6 sm:p-8">
+                    <h4 class="text-xl font-semibold mb-4 text-center text-gray-900">Desglose de Gastos</h4>
+                    <div class="flex justify-center">
+                        <canvas id="expensePieChart" class="max-w-xs w-full"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg p-6 sm:p-8">
+                    <h4 class="text-xl font-semibold mb-4 text-center text-gray-900">Resumen Financiero</h4>
+                    <div class="flex justify-center">
+                        <canvas id="balancePieChart" class="max-w-xs w-full"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg p-6 sm:p-8">
+                    <h4 class="text-xl font-semibold mb-4 text-center text-gray-900">Desglose de Ingresos</h4>
+                    <div class="flex justify-center">
+                        <canvas id="incomePieChart" class="max-w-xs w-full"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto mt-12">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">Álbum de Recuerdos Fotográficos</h2>
+                <p class="text-lg text-gray-600">Un espacio para capturar y revivir nuestros momentos favoritos.</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-lg p-6 sm:p-8">
+                <h4 class="text-xl font-semibold mb-4">Agregar una foto</h4>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                    <div>
+                        <label for="photoFileInput" class="block text-sm font-medium text-gray-700">Seleccionar archivo</label>
+                        <input type="file" id="photoFileInput" accept="image/*" class="mt-1 block w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-pink-50 file:text-pink-700 hover:file:bg-pink-100 cursor-pointer">
+                    </div>
+                    <div>
+                        <label for="photoTitle" class="block text-sm font-medium text-gray-700">Título</label>
+                        <input type="text" id="photoTitle" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-pink-300 focus:ring focus:ring-pink-200 focus:ring-opacity-50 px-2 py-1" placeholder="Ej. Nuestro viaje a la playa">
+                    </div>
+                    <div>
+                        <label for="photoDescription" class="block text-sm font-medium text-gray-700">Descripción</label>
+                        <input type="text" id="photoDescription" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-pink-300 focus:ring focus:ring-pink-200 focus:ring-opacity-50 px-2 py-1" placeholder="Ej. Atardeceres juntos y risas infinitas">
+                    </div>
+                </div>
+                <div class="flex justify-end">
+                    <button id="addPhotoBtn" class="bg-pink-500 hover:bg-pink-600 text-white font-bold py-2 px-4 rounded-full transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-pink-500 focus:ring-opacity-50 shadow-md">
+                        Agregar Foto
+                    </button>
+                </div>
+                
+                <hr class="my-8 border-gray-200">
+
+                <div id="photoGallery" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    </div>
+                <div id="noPhotosMessage" class="hidden text-center py-8 text-gray-500">
+                    Aún no hay fotos en el álbum. ¡Agreguemos algunas para llenarlo de recuerdos!
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto mt-12">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">Un Mensaje Especial para Nosotros</h2>
+                <p class="text-lg text-gray-600">Deja que el corazón nos recuerde por qué somos el mejor equipo.</p>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg p-6 sm:p-8">
+                <div class="flex justify-center mb-6">
+                    <button id="generateMessageBtn" class="bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 px-6 rounded-full transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-pink-500 focus:ring-opacity-50 shadow-lg">
+                        Generar Mensaje de Amor ✨
+                    </button>
+                </div>
+                <div id="messageOutput" class="message-box bg-gray-100 p-6 rounded-lg text-center text-gray-700 italic">
+                    <p>Haz clic en el botón para recibir un mensaje especial.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-8 text-center mt-12 rounded-t-3xl shadow-2xl">
+        <p class="text-sm">Hecho con todo mi amor para mi esposa.</p>
+        <p class="text-xs text-gray-500 mt-1">&copy; 2025. Todos los derechos reservados a la mujer más increíble del mundo.</p>
+    </footer>
+
+    <script>
+        // Datos de gastos e ingresos
+        let expenses = [];
+        let incomes = [];
+
+        // Referencias a elementos del DOM
+        const generateMessageBtn = document.getElementById('generateMessageBtn');
+        const messageOutput = document.getElementById('messageOutput');
+        
+        // Referencias para la sección de gastos
+        const addExpenseBtn = document.getElementById('addExpenseBtn');
+        const expenseConceptInput = document.getElementById('expenseConcept');
+        const expenseTotalInput = document.getElementById('expenseTotal');
+        const expenseHerInput = document.getElementById('expenseHer');
+        const expenseMeInput = document.getElementById('expenseMe');
+        const expenseTableBody = document.getElementById('expenseTableBody');
+
+        // Referencias para la nueva sección de ingresos
+        const addIncomeBtn = document.getElementById('addIncomeBtn');
+        const incomeConceptInput = document.getElementById('incomeConcept');
+        const incomeTotalInput = document.getElementById('incomeTotal');
+        const incomeHerInput = document.getElementById('incomeHer');
+        const incomeMeInput = document.getElementById('incomeMe');
+
+        // Referencias para la tabla de totales
+        const totalExpensesElem = document.getElementById('totalExpenses');
+        const totalContributionHerElem = document.getElementById('totalContributionHer');
+        const totalContributionMeElem = document.getElementById('totalContributionMe');
+        const totalIncomeElem = document.getElementById('totalIncome');
+        const totalIncomeHerElem = document.getElementById('totalIncomeHer');
+        const totalIncomeMeElem = document.getElementById('totalIncomeMe');
+        const totalBalanceElem = document.getElementById('totalBalance');
+        const balanceHerElem = document.getElementById('balanceHer');
+        const balanceMeElem = document.getElementById('balanceMe');
+
+        // Referencias para la sección de fotos
+        const addPhotoBtn = document.getElementById('addPhotoBtn');
+        const photoFileInput = document.getElementById('photoFileInput');
+        const photoTitleInput = document.getElementById('photoTitle');
+        const photoDescriptionInput = document.getElementById('photoDescription');
+        const photoGallery = document.getElementById('photoGallery');
+        const noPhotosMessage = document.getElementById('noPhotosMessage');
+
+        // Referencias para los nuevos gráficos circulares
+        const expensePieChartCanvas = document.getElementById('expensePieChart');
+        const balancePieChartCanvas = document.getElementById('balancePieChart');
+        const incomePieChartCanvas = document.getElementById('incomePieChart');
+        let expensePieChartInstance;
+        let balancePieChartInstance;
+        let incomePieChartInstance;
+
+        // --- Lógica para la función de la IA de Gemini ---
+        generateMessageBtn.addEventListener('click', async () => {
+            messageOutput.innerHTML = '<p>Generando mensaje... Por favor, espera. ❤️</p>';
+            generateMessageBtn.disabled = true;
+            
+            const totalExpenses = expenses.reduce((sum, item) => sum + item.total, 0);
+            const totalHerContribution = expenses.reduce((sum, item) => sum + item.aportaElla, 0);
+            const totalMeContribution = expenses.reduce((sum, item) => sum + item.aportaYo, 0);
+            const totalIncomeHer = incomes.reduce((sum, item) => sum + item.aportaElla, 0);
+            const totalIncomeMe = incomes.reduce((sum, item) => sum + item.aportaYo, 0);
+            const saldoHer = totalIncomeHer - totalHerContribution;
+            const saldoMe = totalIncomeMe - totalContributionMe;
+
+            const prompt = `Basado en nuestro presupuesto mensual, que es un esfuerzo de equipo (ella gana ${totalIncomeHer} soles, yo gano ${totalIncomeMe} soles, los gastos totales son ${totalExpenses} soles, su saldo restante es ${saldoHer} soles, mi saldo restante es ${saldoMe} soles), escribe un mensaje corto, romántico y dulce para mi esposa. El mensaje debe enfatizar nuestro trabajo en equipo, amor y sociedad financiera. Hazlo amoroso y apreciativo. El lenguaje debe ser español.`;
+
+            const apiKey = "TU_API_KEY_AQUI"; 
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=${apiKey}`;
+            const chatHistory = [{ role: "user", parts: [{ text: prompt }] }];
+            const payload = { contents: chatHistory };
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Error de red o API: ${response.status}`);
+                }
+
+                const result = await response.json();
+                
+                if (result.candidates && result.candidates.length > 0 &&
+                    result.candidates[0].content && result.candidates[0].content.parts &&
+                    result.candidates[0].content.parts.length > 0) {
+                    const text = result.candidates[0].content.parts[0].text;
+                    messageOutput.innerHTML = `<p>${text}</p>`;
+                } else {
+                    messageOutput.innerHTML = `<p>Error al generar el mensaje. Intenta de nuevo. 😔</p>`;
+                }
+
+            } catch (error) {
+                console.error("Error al llamar a la API:", error);
+                messageOutput.innerHTML = `<p>Ocurrió un error. Verifica tu conexión y vuelve a intentarlo. 😔</p>`;
+            } finally {
+                generateMessageBtn.disabled = false;
+            }
+        });
+
+        // --- Nuevas funciones para la tabla de gastos e ingresos interactiva y los gráficos ---
+        
+        // Función para guardar los datos en localStorage
+        function saveData() {
+            localStorage.setItem('expenses', JSON.stringify(expenses));
+            localStorage.setItem('incomes', JSON.stringify(incomes));
+        }
+
+        // Función para cargar los datos desde localStorage
+        function loadData() {
+            const storedExpenses = localStorage.getItem('expenses');
+            const storedIncomes = localStorage.getItem('incomes');
+
+            if (storedExpenses) {
+                expenses = JSON.parse(storedExpenses);
+            } else {
+                // Datos predeterminados si no hay nada guardado
+                expenses = [
+                    { concepto: 'Apoyo Familiar', total: 200, aportaElla: 200, aportaYo: 0 },
+                    { concepto: 'Pago Celular', total: 360, aportaElla: 0, aportaYo: 360 },
+                    { concepto: 'Pago Yape', total: 208, aportaElla: 104, aportaYo: 104 },
+                    { concepto: 'Pago Tarjeta CMR', total: 400, aportaElla: 200, aportaYo: 200 },
+                    { concepto: 'Pago Tarjeta Ripley', total: 330, aportaElla: 165, aportaYo: 165 },
+                    { concepto: 'Pago de la Cama', total: 330, aportaElla: 165, aportaYo: 165 }
+                ];
+            }
+
+            if (storedIncomes) {
+                incomes = JSON.parse(storedIncomes);
+            } else {
+                incomes = [
+                    { concepto: 'Ingreso mensual Ella', aportaElla: 1447, aportaYo: 0 },
+                    { concepto: 'Ingreso mensual Yo', aportaElla: 0, aportaYo: 1375 }
+                ];
+            }
+        }
+
+        function updateTotals() {
+            const totalExpenses = expenses.reduce((sum, item) => sum + item.total, 0);
+            const totalContributionHer = expenses.reduce((sum, item) => sum + item.aportaElla, 0);
+            const totalContributionMe = expenses.reduce((sum, item) => sum + item.aportaYo, 0);
+
+            const totalIncomeHer = incomes.reduce((sum, item) => sum + item.aportaElla, 0);
+            const totalIncomeMe = incomes.reduce((sum, item) => sum + item.aportaYo, 0);
+            const totalIncome = totalIncomeHer + totalIncomeMe;
+
+            const balanceHer = totalIncomeHer - totalContributionHer;
+            const balanceMe = totalIncomeMe - totalContributionMe;
+            const totalBalance = totalIncome - totalExpenses;
+
+            totalExpensesElem.textContent = totalExpenses.toFixed(2);
+            totalContributionHerElem.textContent = totalContributionHer.toFixed(2);
+            totalContributionMeElem.textContent = totalContributionMe.toFixed(2);
+
+            totalIncomeElem.textContent = totalIncome.toFixed(2);
+            totalIncomeHerElem.textContent = totalIncomeHer.toFixed(2);
+            totalIncomeMeElem.textContent = totalIncomeMe.toFixed(2);
+            totalBalanceElem.textContent = totalBalance.toFixed(2);
+
+            balanceHerElem.textContent = balanceHer.toFixed(2);
+            balanceMeElem.textContent = balanceMe.toFixed(2);
+            
+            balanceHerElem.style.color = balanceHer >= 0 ? '#22C55E' : '#EF4444';
+            balanceMeElem.style.color = balanceMe >= 0 ? '#22C55E' : '#EF4444';
+
+            renderExpensePieChart();
+            renderBalancePieChart();
+            renderIncomePieChart();
+            saveData(); // Guardar cambios cada vez que se actualiza la tabla
+        }
+
+        function renderExpensePieChart() {
+            const expenseLabels = expenses.map(item => item.concepto);
+            const expenseData = expenses.map(item => item.total);
+
+            const chartData = {
+                labels: expenseLabels,
+                datasets: [{
+                    data: expenseData,
+                    backgroundColor: [
+                        '#E8C47E', '#4299E1', '#F56565', '#63B3ED', '#A0AEC0', '#ED8936', '#48BB78'
+                    ],
+                    hoverOffset: 4
+                }]
+            };
+
+            const chartOptions = {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: {
+                            color: 'var(--color-text-dim)'
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                let label = context.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                if (context.parsed !== null) {
+                                    label += new Intl.NumberFormat('es-PE', { style: 'currency', currency: 'PEN' }).format(context.parsed);
+                                }
+                                return label;
+                            }
+                        }
+                    }
+                }
+            };
+
+            if (expensePieChartInstance) {
+                expensePieChartInstance.data = chartData;
+                expensePieChartInstance.update();
+            } else {
+                expensePieChartInstance = new Chart(expensePieChartCanvas, {
+                    type: 'pie',
+                    data: chartData,
+                    options: chartOptions
+                });
+            }
+        }
+
+        function renderBalancePieChart() {
+            const totalIncome = incomes.reduce((sum, item) => sum + item.aportaElla + item.aportaYo, 0);
+            const totalExpenses = expenses.reduce((sum, item) => sum + item.total, 0);
+
+            const chartData = {
+                labels: ['Ingresos Totales', 'Gastos Totales'],
+                datasets: [{
+                    data: [totalIncome, totalExpenses],
+                    backgroundColor: ['#48BB78', '#F56565'], // green, red
+                    hoverOffset: 4
+                }]
+            };
+
+            const chartOptions = {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: {
+                            color: 'var(--color-text-dim)'
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                let label = context.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                if (context.parsed !== null) {
+                                    label += new Intl.NumberFormat('es-PE', { style: 'currency', currency: 'PEN' }).format(context.parsed);
+                                }
+                                return label;
+                            }
+                        }
+                    }
+                }
+            };
+
+            if (balancePieChartInstance) {
+                balancePieChartInstance.data = chartData;
+                balancePieChartInstance.update();
+            } else {
+                balancePieChartInstance = new Chart(balancePieChartCanvas, {
+                    type: 'pie',
+                    data: chartData,
+                    options: chartOptions
+                });
+            }
+        }
+
+        function renderIncomePieChart() {
+            const totalIncomeHer = incomes.reduce((sum, item) => sum + item.aportaElla, 0);
+            const totalIncomeMe = incomes.reduce((sum, item) => sum + item.aportaYo, 0);
+
+            const chartData = {
+                labels: ['Aporta Ella', 'Aporto Yo'],
+                datasets: [{
+                    data: [totalIncomeHer, totalIncomeMe],
+                    backgroundColor: ['#F56565', '#4299E1'], // red, blue
+                    hoverOffset: 4
+                }]
+            };
+
+            const chartOptions = {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: {
+                            color: 'var(--color-text-dim)'
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                let label = context.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                if (context.parsed !== null) {
+                                    label += new Intl.NumberFormat('es-PE', { style: 'currency', currency: 'PEN' }).format(context.parsed);
+                                }
+                                return label;
+                            }
+                        }
+                    }
+                }
+            };
+
+            if (incomePieChartInstance) {
+                incomePieChartInstance.data = chartData;
+                incomePieChartInstance.update();
+            } else {
+                incomePieChartInstance = new Chart(incomePieChartCanvas, {
+                    type: 'pie',
+                    data: chartData,
+                    options: chartOptions
+                });
+            }
+        }
+        
+        function handleExpenseChange(index, input, field) {
+            expenses[index][field] = parseFloat(input.value) || 0;
+            updateTotals();
+        }
+
+        function handleIncomeChange(index, input, field) {
+            incomes[index][field] = parseFloat(input.value) || 0;
+            updateTotals();
+        }
+
+        function updateIncomeTotal() {
+            const total = (parseFloat(incomeHerInput.value) || 0) + (parseFloat(incomeMeInput.value) || 0);
+            incomeTotalInput.value = total.toFixed(2);
+        }
+
+        function renderExpenseTable() {
+            expenseTableBody.innerHTML = '';
+            
+            incomes.forEach((item, index) => {
+                const row = document.createElement('tr');
+                row.className = 'bg-gray-900';
+                row.innerHTML = `
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">
+                        <input type="text" class="w-full bg-transparent border-none focus:outline-none focus:ring-0" value="${item.concepto}" oninput="handleIncomeChange(${index}, this, 'concepto')">
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm text-green-500">
+                        <input type="number" class="w-full text-right bg-transparent border-none focus:outline-none focus:ring-0 no-spin" value="${item.aportaElla + item.aportaYo}" readonly>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm text-green-500">
+                        <input type="number" class="w-full text-right bg-transparent border-none focus:outline-none focus:ring-0 no-spin" value="${item.aportaElla}" oninput="handleIncomeChange(${index}, this, 'aportaElla')">
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm text-green-500">
+                        <input type="number" class="w-full text-right bg-transparent border-none focus:outline-none focus:ring-0 no-spin" value="${item.aportaYo}" oninput="handleIncomeChange(${index}, this, 'aportaYo')">
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                        <button onclick="deleteIncome(${index})" class="text-gray-500 hover:text-red-600 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline-block" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.728-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm6 0a1 1 0 11-2 0v6a1 1 0 112 0V8z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                    </td>
+                `;
+                expenseTableBody.appendChild(row);
+            });
+
+            expenses.forEach((item, index) => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">
+                        <input type="text" class="w-full bg-transparent border-none focus:outline-none focus:ring-0" value="${item.concepto}" oninput="handleExpenseChange(${index}, this, 'concepto')">
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm text-gray-500">
+                        <input type="number" class="w-full text-right bg-transparent border-none focus:outline-none focus:ring-0 no-spin" value="${item.total}" oninput="handleExpenseChange(${index}, this, 'total')">
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm text-gray-300">
+                        <input type="number" class="w-full text-right bg-transparent border-none focus:outline-none focus:ring-0 no-spin" value="${item.aportaElla}" oninput="handleExpenseChange(${index}, this, 'aportaElla')">
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm text-gray-300">
+                        <input type="number" class="w-full text-right bg-transparent border-none focus:outline-none focus:ring-0 no-spin" value="${item.aportaYo}" oninput="handleExpenseChange(${index}, this, 'aportaYo')">
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                        <button onclick="deleteExpense(${index})" class="text-gray-500 hover:text-red-600 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline-block" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.728-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm6 0a1 1 0 11-2 0v6a1 1 0 112 0V8z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                    </td>
+                `;
+                expenseTableBody.appendChild(row);
+            });
+            updateTotals();
+        }
+
+        // Funciones para eliminar gastos e ingresos
+        function deleteExpense(index) {
+            expenses.splice(index, 1);
+            renderExpenseTable();
+        }
+
+        function deleteIncome(index) {
+            incomes.splice(index, 1);
+            renderExpenseTable();
+        }
+
+        // Agregar nuevo gasto
+        addExpenseBtn.addEventListener('click', () => {
+            const concepto = expenseConceptInput.value;
+            const total = parseFloat(expenseTotalInput.value);
+            const aportaElla = parseFloat(expenseHerInput.value);
+            const aportaYo = parseFloat(expenseMeInput.value);
+
+            if (concepto && !isNaN(total) && !isNaN(aportaElla) && !isNaN(aportaYo)) {
+                expenses.push({ concepto, total, aportaElla, aportaYo });
+                expenseConceptInput.value = '';
+                expenseTotalInput.value = '';
+                expenseHerInput.value = '';
+                expenseMeInput.value = '';
+                renderExpenseTable();
+            } else {
+                alert('Por favor, completa todos los campos para agregar un gasto.');
+            }
+        });
+
+        // Agregar nuevo ingreso
+        addIncomeBtn.addEventListener('click', () => {
+            const concepto = incomeConceptInput.value;
+            const aportaElla = parseFloat(incomeHerInput.value) || 0;
+            const aportaYo = parseFloat(incomeMeInput.value) || 0;
+
+            if (concepto && (aportaElla > 0 || aportaYo > 0)) {
+                incomes.push({ concepto, aportaElla, aportaYo });
+                incomeConceptInput.value = '';
+                incomeTotalInput.value = '';
+                incomeHerInput.value = '';
+                incomeMeInput.value = '';
+                renderExpenseTable();
+            } else {
+                alert('Por favor, completa el concepto y al menos una de las aportaciones para agregar un ingreso.');
+            }
+        });
+
+        // --- Funciones para la sección de fotos ---
+        
+        // Función para obtener fotos de localStorage
+        function getPhotosFromLocalStorage() {
+            try {
+                const photos = JSON.parse(localStorage.getItem('photoAlbum'));
+                return Array.isArray(photos) ? photos : [];
+            } catch (e) {
+                console.error("Error al parsear el localStorage", e);
+                return [];
+            }
+        }
+
+        // Función para guardar fotos en localStorage
+        function savePhotosToLocalStorage(photos) {
+            localStorage.setItem('photoAlbum', JSON.stringify(photos));
+        }
+
+        function renderPhotos() {
+            const photos = getPhotosFromLocalStorage();
+            photoGallery.innerHTML = '';
+            if (photos.length === 0) {
+                noPhotosMessage.classList.remove('hidden');
+            } else {
+                noPhotosMessage.classList.add('hidden');
+                photos.forEach((photo, index) => {
+                    const photoCard = document.createElement('div');
+                    photoCard.className = 'bg-white rounded-lg shadow-md overflow-hidden relative group';
+                    photoCard.innerHTML = `
+                        <img src="${photo.src}" alt="${photo.title}" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h5 class="text-lg font-semibold text-gray-900">${photo.title}</h5>
+                            <p class="text-sm text-gray-500">${photo.description}</p>
+                        </div>
+                        <button onclick="deletePhoto(${index})" class="absolute top-2 right-2 p-2 bg-red-500 text-white rounded-full opacity-0 group-hover:opacity-100 transition-opacity transform hover:scale-110">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.728-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm6 0a1 1 0 11-2 0v6a1 1 0 112 0V8z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                    `;
+                    photoGallery.appendChild(photoCard);
+                });
+            }
+        }
+
+        function deletePhoto(index) {
+            let photos = getPhotosFromLocalStorage();
+            photos.splice(index, 1);
+            savePhotosToLocalStorage(photos);
+            renderPhotos();
+        }
+
+        addPhotoBtn.addEventListener('click', () => {
+            const file = photoFileInput.files[0];
+            const title = photoTitleInput.value.trim();
+            const description = photoDescriptionInput.value.trim();
+
+            if (file && title) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const newPhoto = {
+                        src: e.target.result,
+                        title: title,
+                        description: description
+                    };
+                    const photos = getPhotosFromLocalStorage();
+                    photos.push(newPhoto);
+                    savePhotosToLocalStorage(photos);
+                    renderPhotos();
+                    // Clear form fields
+                    photoFileInput.value = '';
+                    photoTitleInput.value = '';
+                    photoDescriptionInput.value = '';
+                };
+                reader.readAsDataURL(file);
+            } else {
+                alert('Por favor, selecciona un archivo y añade un título.');
+            }
+        });
+
+        // Inicializar la página al cargar
+        document.addEventListener('DOMContentLoaded', () => {
+            loadData();
+            renderExpenseTable();
+            renderPhotos();
+        });
+    </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
